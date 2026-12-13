@@ -16,7 +16,7 @@ My current work focuses on:
 
 I also bring **7 years of professional experience with DJI UAV systems**, including diagnostics, repairs, troubleshooting and warranty-related assessment.
 
-I am currently open to full-time GIS / UAV data-processing / QA roles. Alongside my job search, I am developing DroneCube Analytics and researching industry needs and potential future B2B partnerships.**.
+I am currently open to full-time GIS / UAV data-processing / QA roles. Alongside my job search, I am developing DroneCube Analytics and researching industry needs and potential future B2B partnerships.
 
 ---
 
