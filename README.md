@@ -261,7 +261,7 @@ I am currently open to full-time opportunities in:
 
 I am particularly interested in **Wrocław-based, hybrid and remote opportunities**.
 
-I am also open to selected **B2B and freelance GIS / UAV data-processing projects**, especially when clients already have imagery or spatial data that need processing, QA or analysis.
+Through DroneCube Analytics, I am exploring future opportunities in UAV data processing, GIS, quality assurance and white-label collaboration with drone operators, surveyors and geospatial teams.
 
 ---
 
